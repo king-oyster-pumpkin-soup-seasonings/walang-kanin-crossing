@@ -1,0 +1,14 @@
+using UnityEngine;
+using UnityEngine.EventSystems;
+
+public class DeselectOnUnhover : MonoBehaviour, IPointerExitHandler
+{
+    public void OnPointerExit(PointerEventData eventData)
+    {
+        if (EventSystem.current != null &&
+            EventSystem.current.currentSelectedGameObject == gameObject)
+        {
+            EventSystem.current.SetSelectedGameObject(null);
+        }
+    }
+}

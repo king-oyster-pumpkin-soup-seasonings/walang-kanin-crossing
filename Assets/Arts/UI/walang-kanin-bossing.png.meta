@@ -1,0 +1,806 @@
+fileFormatVersion: 2
+guid: 49ddde8d22f53bbb2983a5128ea1dd36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4375003858166253411
+    second: walang-kanin-bossing_0
+  - first:
+      213: 4047413758614250251
+    second: walang-kanin-bossing_1
+  - first:
+      213: 1759874307944124649
+    second: walang-kanin-bossing_2
+  - first:
+      213: -8597013199601503887
+    second: walang-kanin-bossing_3
+  - first:
+      213: -7553711332068472258
+    second: walang-kanin-bossing_4
+  - first:
+      213: 2276093508625606851
+    second: walang-kanin-bossing_5
+  - first:
+      213: 2138145383980080788
+    second: walang-kanin-bossing_6
+  - first:
+      213: 1193070432893260659
+    second: walang-kanin-bossing_7
+  - first:
+      213: 8219182945963186445
+    second: walang-kanin-bossing_8
+  - first:
+      213: 856770032393909179
+    second: walang-kanin-bossing_9
+  - first:
+      213: -8687951272648095608
+    second: walang-kanin-bossing_10
+  - first:
+      213: 3431077380833288456
+    second: walang-kanin-bossing_11
+  - first:
+      213: 2173646013534954644
+    second: walang-kanin-bossing_12
+  - first:
+      213: 1552194307941642381
+    second: walang-kanin-bossing_13
+  - first:
+      213: -2828489779436793989
+    second: walang-kanin-bossing_14
+  - first:
+      213: -235000457530872184
+    second: walang-kanin-bossing_15
+  - first:
+      213: -8309355568479432332
+    second: walang-kanin-bossing_16
+  - first:
+      213: 1641433576208774353
+    second: walang-kanin-bossing_17
+  - first:
+      213: 9021729478454860257
+    second: walang-kanin-bossing_18
+  - first:
+      213: -4640892384844724675
+    second: walang-kanin-bossing_19
+  - first:
+      213: -3969814038816603149
+    second: walang-kanin-bossing_20
+  - first:
+      213: -5092362091189546090
+    second: walang-kanin-bossing_21
+  - first:
+      213: 8618125418303834234
+    second: walang-kanin-bossing_22
+  - first:
+      213: -1956913613929104143
+    second: walang-kanin-bossing_23
+  - first:
+      213: 8606666266465463151
+    second: walang-kanin-bossing_24
+  - first:
+      213: -724799756013623818
+    second: walang-kanin-bossing_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: walang-kanin-bossing_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 864
+        height: 1152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36786f844d227bc30800000000000000
+      internalID: 4375003858166253411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_1
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 544
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b032b3d8e5d4b2830800000000000000
+      internalID: 4047413758614250251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_2
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 536
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e0985edb545c6810800000000000000
+      internalID: 1759874307944124649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 525
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171786c3b0641b880800000000000000
+      internalID: -8597013199601503887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 518
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a47349093db2790800000000000000
+      internalID: -7553711332068472258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_5
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 517
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c8a331acfe469f10800000000000000
+      internalID: 2276093508625606851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 493
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e164af5e73cad10800000000000000
+      internalID: 2138145383980080788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_7
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 265
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373df90dc33ae8010800000000000000
+      internalID: 1193070432893260659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 83
+        width: 5
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d09951e9757601270800000000000000
+      internalID: 8219182945963186445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_9
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 83
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3f90b1ecbd3eb00800000000000000
+      internalID: 856770032393909179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 66
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88848e729523e6780800000000000000
+      internalID: -8687951272648095608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_11
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 68
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 801227103b2ad9f20800000000000000
+      internalID: 3431077380833288456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_12
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 73
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494e13868875a2e10800000000000000
+      internalID: 2173646013534954644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 59
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d80be3bcf708a8510800000000000000
+      internalID: 1552194307941642381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_14
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 51
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fc8d5188f2fb8d0800000000000000
+      internalID: -2828489779436793989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_15
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 50
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e61d6345c1dbcf0800000000000000
+      internalID: -235000457530872184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_16
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 39
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4719e54a22d3fac80800000000000000
+      internalID: -8309355568479432332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_17
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 48
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4b250142b87c610800000000000000
+      internalID: 1641433576208774353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_18
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 41
+        width: 17
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e9d8f6592f933d70800000000000000
+      internalID: 9021729478454860257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_19
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 42
+        width: 16
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d36c388e6fc389fb0800000000000000
+      internalID: -4640892384844724675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_20
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f34af72a2368e8c0800000000000000
+      internalID: -3969814038816603149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_21
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 49
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6935bf698ab4459b0800000000000000
+      internalID: -5092362091189546090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_22
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 32
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a78c3cb386bb99770800000000000000
+      internalID: 8618125418303834234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_23
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 36
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc31a1bf65a7d4e0800000000000000
+      internalID: -1956913613929104143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_24
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 36
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6be2098e55017770800000000000000
+      internalID: 8606666266465463151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: walang-kanin-bossing_25
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 36
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f5a489467ef0f5f0800000000000000
+      internalID: -724799756013623818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      walang-kanin-bossing_0: 4375003858166253411
+      walang-kanin-bossing_1: 4047413758614250251
+      walang-kanin-bossing_10: -8687951272648095608
+      walang-kanin-bossing_11: 3431077380833288456
+      walang-kanin-bossing_12: 2173646013534954644
+      walang-kanin-bossing_13: 1552194307941642381
+      walang-kanin-bossing_14: -2828489779436793989
+      walang-kanin-bossing_15: -235000457530872184
+      walang-kanin-bossing_16: -8309355568479432332
+      walang-kanin-bossing_17: 1641433576208774353
+      walang-kanin-bossing_18: 9021729478454860257
+      walang-kanin-bossing_19: -4640892384844724675
+      walang-kanin-bossing_2: 1759874307944124649
+      walang-kanin-bossing_20: -3969814038816603149
+      walang-kanin-bossing_21: -5092362091189546090
+      walang-kanin-bossing_22: 8618125418303834234
+      walang-kanin-bossing_23: -1956913613929104143
+      walang-kanin-bossing_24: 8606666266465463151
+      walang-kanin-bossing_25: -724799756013623818
+      walang-kanin-bossing_3: -8597013199601503887
+      walang-kanin-bossing_4: -7553711332068472258
+      walang-kanin-bossing_5: 2276093508625606851
+      walang-kanin-bossing_6: 2138145383980080788
+      walang-kanin-bossing_7: 1193070432893260659
+      walang-kanin-bossing_8: 8219182945963186445
+      walang-kanin-bossing_9: 856770032393909179
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
