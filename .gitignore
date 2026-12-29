@@ -112,3 +112,29 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# AI / Agent files and configuration
+AGENTS.md
+AGENTS.local.md
+GEMINI.md
+GEMINI.local.md
+CLAUDE.md
+CLAUDE.local.md
+.agents/
+.agent/
+_agents/
+_agent/
+.gemini/
+.claude/
+.codex/
+.cursor/
+.cursorrules
+.cursorignore
+.windsurf/
+.windsurfrules
+.clinerules
+.continue/
+.aider*
+.mcp.json
+mcp_config.json
+.github/copilot-instructions.md
